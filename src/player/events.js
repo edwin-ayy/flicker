@@ -1,0 +1,18 @@
+export const CINESRC_EVENTS = Object.freeze([
+  'cinesrc:ready',
+  'cinesrc:play',
+  'cinesrc:pause',
+  'cinesrc:timeupdate',
+  'cinesrc:seeking',
+  'cinesrc:seeked',
+  'cinesrc:ended',
+  'cinesrc:volumechange',
+  'cinesrc:ratechange',
+  'cinesrc:loadedmetadata',
+  'cinesrc:nextepisode',
+  'cinesrc:skipintro',
+  'cinesrc:sourceused',
+  'cinesrc:close',
+  'cinesrc:error',
+  'cinesrc:response',
+])
